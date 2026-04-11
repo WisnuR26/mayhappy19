@@ -7,7 +7,7 @@
 
   <style>
     * {margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
-    body{height:100vh;overflow:hidden;}
+    body{height:100vh;overflow:auto;}
 
     /* COVER */
     #cover{
@@ -28,12 +28,12 @@
 
     /* CONTENT */
     #content{
-      background:linear-gradient(#87ceeb,#e0f6ff);height:100vh;padding:40px 20px;text-align:center;
+      background:linear-gradient(#87ceeb,#e0f6ff);min-height:100vh;padding:60px 20px;text-align:center;
       opacity:0;transition:opacity 1.5s ease;color:#2c3e50;position:relative;
     }
     h2{margin-bottom:5px;}
     .name{font-size:1.1rem;margin-bottom:25px;color:#34495e;}
-    .typing{font-size:1.1rem;line-height:1.8;min-height:140px;white-space:pre-line;}
+    .typing{font-size:1.1rem;margin-bottom:50px;line-height:1.8;min-height:140px;white-space:pre-line;}
 
     /* AWAN */
     .cloud{position:absolute;top:20%;width:100px;opacity:.6;animation:moveCloud 70s linear infinite;}
@@ -112,7 +112,8 @@ nggak semua orang bisa kayak gitu loh
 semoga kamu tetap jadi diri kamu yang sekarang,
 yang sederhana tapi selalu punya cara sendiri buat bikin semuanya terasa lebih ringan 
 
-Semangat Terusss`;
+Semangat Terusss
+BTW Dapat Salam Dari Gerbang Pendakian Gunung Rinjani 😆`;
 
     let index=0;
     function typeText(){
